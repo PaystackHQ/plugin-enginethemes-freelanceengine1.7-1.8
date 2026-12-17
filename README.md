@@ -7,7 +7,7 @@ verifies the transaction when they return to the site.
 
 ## Requirements
 
-- PHP with the 19 Nov 2026 security fixes, rated up to critical by php.net and including remote code execution flaws in sessions, PHP-FPM and the engine core (for example GHSA-658j-r8rw-q6mx, GHSA-fm2m-fjf5-v3cp, GHSA-qc49-hpvq-g2w6; [php.net announcement](https://www.php.net/archive/2026.php#2026-11-19-1), [ChangeLog](https://www.php.net/ChangeLog-8.php)): **8.2.36, 8.3.37, 8.4.28, 8.5.13, 8.6.0 or later**. These releases also include the 21 Oct 2026 fixes. PHP 8.1 and older no longer receive security fixes.
+- PHP with the 17 Dec 2026 security fixes, which include critical flaws in the Apache module (mod_php), MySQL string escaping and shell escaping (CVE-2026-151113, CVE-2026-150630, CVE-2026-151070, CVE-2026-128988; [php.net announcement](https://www.php.net/archive/2026.php#2026-12-17-1), [ChangeLog](https://www.php.net/ChangeLog-8.php)): **8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 or later**. These releases also include the 19 Nov and 21 Oct 2026 fixes. PHP 8.1 and older no longer receive security fixes, and PHP 8.2 reaches end of life on 31 Dec 2026.
 - FreelanceEngine theme 1.7 or 1.8 (a commercial theme from EngineThemes)
 - WordPress version supported by your FreelanceEngine release
 
